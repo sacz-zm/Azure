@@ -21,7 +21,7 @@ class AzureVMCreator:
             "East US": "eastus"
         }
 
-        self.resource_group_var = tk.StringVar(value="tn_sascha_czoske")
+        self.resource_group_var = tk.StringVar(value="RESOURCEGROUP")
         self.vm_name_var = tk.StringVar()
         self.location_var = tk.StringVar()
         self.vm_size_var = tk.StringVar()
